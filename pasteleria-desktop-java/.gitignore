@@ -1,0 +1,19 @@
+# --- Archivos Compilados (Basura que se genera sola) ---
+out/
+bin/
+*.class
+
+# --- Archivos de Configuración del IDE (IntelliJ) ---
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# --- Archivos de Configuración Viejos (Eclipse) ---
+.settings/
+.classpath
+.project
+
+# --- Archivos del Sistema Operativo ---
+.DS_Store
+Thumbs.db

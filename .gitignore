@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+.vscode/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+/build/
+bin/
+out/
+.gradle/
+*.iml
+/.idea/
+.DS_Store
+
+# Sistema
+Thumbs.db
+*.log
